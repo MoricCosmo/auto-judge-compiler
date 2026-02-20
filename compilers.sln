@@ -1,0 +1,45 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "extra", "extra", "{FAFBA4B0-AD50-51C5-0E18-F1BCCECA896C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "files", "files", "{C1D5E5C9-8A7C-F56B-A426-813305FBC412}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "nunit", "nunit", "{21CC2FFD-CB0B-415B-EB3A-DBFA8966E1B4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Test", "extra\files\nunit\Test.csproj", "{4B81304A-35D5-7F5F-636D-AF35878FC020}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "c#-dotnet", "c#-dotnet", "{6E146E11-9B81-32BA-97D7-85C830CAF796}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Main", "extra\files\c#-dotnet\Main.csproj", "{E736414C-8634-D526-EDBD-1F23107060C9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4B81304A-35D5-7F5F-636D-AF35878FC020}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B81304A-35D5-7F5F-636D-AF35878FC020}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B81304A-35D5-7F5F-636D-AF35878FC020}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B81304A-35D5-7F5F-636D-AF35878FC020}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E736414C-8634-D526-EDBD-1F23107060C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E736414C-8634-D526-EDBD-1F23107060C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E736414C-8634-D526-EDBD-1F23107060C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E736414C-8634-D526-EDBD-1F23107060C9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C1D5E5C9-8A7C-F56B-A426-813305FBC412} = {FAFBA4B0-AD50-51C5-0E18-F1BCCECA896C}
+		{21CC2FFD-CB0B-415B-EB3A-DBFA8966E1B4} = {C1D5E5C9-8A7C-F56B-A426-813305FBC412}
+		{4B81304A-35D5-7F5F-636D-AF35878FC020} = {21CC2FFD-CB0B-415B-EB3A-DBFA8966E1B4}
+		{6E146E11-9B81-32BA-97D7-85C830CAF796} = {C1D5E5C9-8A7C-F56B-A426-813305FBC412}
+		{E736414C-8634-D526-EDBD-1F23107060C9} = {6E146E11-9B81-32BA-97D7-85C830CAF796}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {725BACC9-016E-4CB1-AE30-EFE2202CDC85}
+	EndGlobalSection
+EndGlobal

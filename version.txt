@@ -1,0 +1,65 @@
+
+===== GCC =====
+gcc (Debian 14.2.0-19) 14.2.0
+Copyright (C) 2024 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+
+===== G++ =====
+g++ (Debian 14.2.0-19) 14.2.0
+Copyright (C) 2024 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+
+===== Python3 =====
+Python 3.13.5
+
+===== Node =====
+v20.19.2
+
+===== NPM =====
+9.2.0
+
+===== TypeScript =====
+Version 5.9.3
+
+===== Rust =====
+rustc 1.93.1 (01f6ddf75 2026-02-11)
+
+===== Cargo =====
+cargo 1.93.1 (083ac5135 2025-12-15)
+
+===== Java =====
+openjdk 21.0.10 2026-01-20
+OpenJDK Runtime Environment (build 21.0.10+7-Debian-1deb13u1)
+OpenJDK 64-Bit Server VM (build 21.0.10+7-Debian-1deb13u1, mixed mode, sharing)
+
+===== Javac =====
+javac 21.0.10
+
+===== .NET =====
+9.0.311
+
+===== PHP =====
+PHP 8.4.16 (cli) (built: Dec 18 2025 21:19:25) (NTS)
+Copyright (c) The PHP Group
+Built by Debian
+Zend Engine v4.4.16, Copyright (c) Zend Technologies
+    with Zend OPcache v8.4.16, Copyright (c), by Zend Technologies
+
+go version go1.25.7 linux/amd64
+
+Debian clang version 18.1.8 (18+b1)
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
+
+Debian clang version 18.1.8 (18+b1)
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
+
+8.0.418 [/usr/share/dotnet/sdk]
+9.0.311 [/usr/share/dotnet/sdk]
